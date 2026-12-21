@@ -3,35 +3,57 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>lazylab</title>
-<style>
-  body{font-family:-apple-system,"Noto Sans TC",sans-serif;max-width:600px;
-       margin:0 auto;padding:48px 24px;line-height:1.8;color:#2a1b3d;background:#faf6ff}
-  h1{font-size:2rem;margin-bottom:4px}
-  .sub{color:#888;margin-bottom:32px}
-  .card{background:#fff;border:1px solid #e8e0f0;border-radius:16px;padding:20px 24px;margin:16px 0}
-  a{color:#7a4fd0}
-</style>
+<title>lazylab · 小而有趣的手機遊戲</title>
+<link rel="stylesheet" href="/style.css">
 </head>
 <body>
-<h1>lazylab</h1>
-<p class="sub">lazylab</p>
-<div class="card">
-  <h2>Block Hitter</h2>
-  <p>可愛療癒的打磚塊遊戲 — Cute &amp; satisfying block-breaking game</p>
-  <p>
-    <a href="https://play.google.com/store/apps/details?id=com.lazylab.BlockHitter">Google Play</a> ·
-    <a href="/privacy/blockhitter/">隱私政策</a>
-  </p>
-</div>
-<div class="card">
-  <h2>墨線防衛隊 INKANO</h2>
-  <p>畫線擋蟲的塔防遊戲 — Draw lines, stop the bugs</p>
-  <p>
-    <a href="/inkano/">試玩下載（iPhone / Android）</a> ·
-    <a href="/privacy/inkano/">隱私政策</a>
-  </p>
-</div>
-<p>聯絡 Contact: <a href="mailto:lazylab.games@gmail.com">lazylab.games@gmail.com</a></p>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="/"><i></i>lazylab</a>
+  <nav><a href="#games">遊戲</a><a href="mailto:lazylab.games@gmail.com">聯絡</a></nav>
+</div></header>
+
+<main class="wrap">
+  <section class="hero">
+    <span class="eyebrow">獨立遊戲工作室</span>
+    <h1>小小的遊戲，<br><span>大大的樂趣。</span></h1>
+    <p>lazylab 做輕鬆上手、越玩越有味道的手機遊戲。</p>
+  </section>
+
+  <section class="games" id="games">
+    <article class="game bh">
+      <div class="info">
+        <img class="icon" src="/img/bh_icon.png" alt="">
+        <h2>Block Hitter</h2>
+        <p class="tag">可愛療癒的打磚塊</p>
+        <p class="desc">彈跳、連擊、收集星星。一顆會笑的球，陪你打完上百個關卡。</p>
+        <div class="btns">
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.lazylab.BlockHitter">Google Play</a>
+        </div>
+        <div class="small-links"><a href="/privacy/blockhitter/">隱私政策</a></div>
+      </div>
+      <div class="shot"><div class="phone"><img src="/img/bh_shot.png" alt=""></div></div>
+    </article>
+
+    <article class="game ink">
+      <span class="badge">試玩中</span>
+      <div class="info">
+        <img class="icon" src="/img/ink_icon.png" alt="">
+        <h2>墨線防衛隊</h2>
+        <p class="tag">INKANO · 畫線擋蟲的塔防</p>
+        <p class="desc">用墨線改變蟲子的路線，擺好砲塔守住陣地。經典、戰術、無盡三種玩法。</p>
+        <div class="btns">
+          <a class="btn" href="/inkano/">免費試玩</a>
+        </div>
+        <div class="small-links"><a href="/privacy/inkano/">隱私政策</a></div>
+      </div>
+      <div class="shot"><div class="phone"><img src="/img/ink_shot.png" alt=""></div></div>
+    </article>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <span>© 2026 lazylab</span>
+  <span>聯絡 <a href="mailto:lazylab.games@gmail.com">lazylab.games@gmail.com</a></span>
+</div></footer>
 </body>
 </html>
