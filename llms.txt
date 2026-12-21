@@ -1,0 +1,14 @@
+# lazylab
+
+> 有空時做的手機小遊戲。Small mobile games made in spare time.
+
+## 遊戲 Games
+
+- [Block Hitter](https://apps.apple.com/app/id6791591580): 可愛療癒的打磚塊遊戲，彈跳、連擊、收集星星，上百個關卡。iOS 與 Android。A cute brick-breaker with hundreds of levels.
+- [墨線防衛隊 INKANO](https://kmmk42000.github.io/inkano/): 用墨線改變蟲子的路線，擺好砲塔守住陣地。經典、戰術、無盡三種玩法，目前 Android 與 iPhone（TestFlight）免費試玩。A line-drawing tower defense game, in free playtest.
+
+## 其他 Other
+
+- [Block Hitter 隱私政策 Privacy](https://kmmk42000.github.io/privacy/blockhitter/)
+- [Block Hitter 支援 Support](https://kmmk42000.github.io/privacy/blockhitter/support.html)
+- [墨線防衛隊 隱私政策 Privacy](https://kmmk42000.github.io/privacy/inkano/)
