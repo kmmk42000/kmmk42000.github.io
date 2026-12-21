@@ -34,11 +34,12 @@
       <h1>墨線防衛隊</h1>
       <p class="tag">INKANO · 用墨線改變蟲子的路，守住你的陣地。</p>
       <div class="dl">
-        <a href="https://github.com/kmmk42000/kmmk42000.github.io/releases/latest/download/INKANO.apk">
+        <a class="android" href="https://github.com/kmmk42000/kmmk42000.github.io/releases/latest/download/INKANO.apk">
           <b>Android 下載</b><span>APK · 約 55MB · Android 7.1 以上</span></a>
         <a class="ios" href="https://testflight.apple.com/join/PJdkrkdj">
           <b>iPhone 試玩</b><span>透過 TestFlight 加入</span></a>
       </div>
+      <p class="ver">目前版本 1.0 (1) · 2026 年 12 月 21 日更新</p>
     </div>
     <div class="shot-side"><div class="phone"><img src="/img/ink_shot.webp" alt=""></div></div>
   </section>
@@ -52,6 +53,17 @@
   <p class="note">iPhone：先從 App Store 安裝 TestFlight，再點「iPhone 試玩」。出新版時回到這頁重新安裝，進度會保留。</p>
   <p class="note">有問題或建議，寫信到 <a href="mailto:lazylab.games@gmail.com">lazylab.games@gmail.com</a> · <a href="/privacy/inkano/">隱私政策</a></p>
 </main>
+<script>
+(function(){
+  var ua=navigator.userAgent, d=document.documentElement, k=null;
+  if(/android/i.test(ua)) k='android';
+  else if(/iphone|ipad|ipod/i.test(ua)||(/macintosh/i.test(ua)&&navigator.maxTouchPoints>1)) k='ios';
+  if(!k) return;
+  d.classList.add('is-'+k);
+  var a=document.querySelector('.dl a.'+k), t=document.createElement('i');
+  t.textContent='你的手機'; a.appendChild(t);
+})();
+</script>
 <footer style="border-color:#ddd6c7"><div class="wrap"><span>© 2026 lazylab</span></div></footer>
 </body>
 </html>

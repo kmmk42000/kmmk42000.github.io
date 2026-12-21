@@ -78,11 +78,17 @@ footer a{color:var(--fg)}
 .ink-hero h1{font-size:clamp(2.6rem,7vw,4.4rem);line-height:1.05;margin:18px 0 8px;letter-spacing:-.03em}
 .ink-hero .tag{font-size:1.2rem;color:#6f6a5f;margin:0 0 28px}
 .ink-hero .phone{transform:rotate(-4deg)}
-.dl{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:8px 0 56px}
+.dl{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:8px 0 14px}
 .dl a{display:block;text-decoration:none;border-radius:22px;padding:22px 24px;background:#1b1a17;color:#f1ede4}
 .dl a.ios{background:#fff;color:#1b1a17;box-shadow:inset 0 0 0 2px #1b1a17}
 .dl b{display:block;font-size:1.3rem}
 .dl span{opacity:.7;font-size:.92rem}
+.dl a{position:relative}
+.dl a i{position:absolute;top:14px;right:16px;font-style:normal;font-size:.8rem;font-weight:700;padding:3px 10px;border-radius:99px;background:#f1ede4;color:#1b1a17}
+.is-ios .dl a.ios{order:-1;background:#1b1a17;color:#f1ede4;box-shadow:none}
+.is-ios .dl a.android{background:#fff;color:#1b1a17;box-shadow:inset 0 0 0 2px #1b1a17}
+.is-ios .dl a.android i{background:#1b1a17;color:#f1ede4}
+.ver{margin:0 0 56px;font-size:.92rem;color:#6f6a5f}
 .section-title{font-size:1.5rem;margin:0 0 18px;letter-spacing:-.01em}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:56px}
 .step{background:#fff;border:1.5px solid #1b1a17;border-radius:20px;padding:20px}
