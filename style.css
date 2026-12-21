@@ -28,7 +28,7 @@ a{color:inherit}
 .eyebrow{display:inline-block;font-size:.85rem;font-weight:600;color:var(--muted);
   border:1px solid var(--line);border-radius:99px;padding:4px 14px;margin-bottom:22px}
 .hero h1{font-size:clamp(2.4rem,6vw,4.2rem);line-height:1.1;letter-spacing:-.035em;margin:0 0 18px;font-weight:800}
-.hero h1 span{background:linear-gradient(90deg,#ff5fa2,#7b5cff,#3d8bff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1 .g{background:linear-gradient(90deg,#ff5fa2,#7b5cff,#3d8bff);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero p{font-size:1.15rem;color:var(--muted);max-width:520px;margin:0}
 
 /* game cards */
@@ -82,8 +82,9 @@ footer a{color:var(--fg)}
 .dl a{display:block;text-decoration:none;border-radius:22px;padding:22px 24px;background:#1b1a17;color:#f1ede4}
 .dl a.ios{background:#fff;color:#1b1a17;box-shadow:inset 0 0 0 2px #1b1a17}
 .dl b{display:block;font-size:1.3rem}
-.dl span{opacity:.7;font-size:.92rem}
+.dl a > span{opacity:.7;font-size:.92rem}
 .dl a{position:relative}
+.dl a:has(i) b{padding-right:92px}
 .dl a i{position:absolute;top:14px;right:16px;font-style:normal;font-size:.8rem;font-weight:700;padding:3px 10px;border-radius:99px;background:#f1ede4;color:#1b1a17}
 .is-ios .dl a.ios{order:-1;background:#1b1a17;color:#f1ede4;box-shadow:none}
 .is-ios .dl a.android{background:#fff;color:#1b1a17;box-shadow:inset 0 0 0 2px #1b1a17}
@@ -144,3 +145,15 @@ footer a{color:var(--fg)}
 .doc .nav a.logo{color:var(--fg)}
 .doc .nav nav a,.doc footer span{color:var(--muted)}
 .doc .card h2{margin-top:4px}
+
+/* language switch */
+html.en .zh,html:not(.en) .en{display:none}
+.lang{margin-left:22px;font:inherit;font-size:.85rem;font-weight:700;padding:5px 12px;border-radius:99px;border:1.5px solid currentColor;background:none;color:var(--muted);cursor:pointer}
+.page-ink .lang{color:#6f6a5f}
+.lang:hover{color:var(--fg)}
+@media(max-width:720px){.lang{margin-left:14px}}
+/* 404 */
+.nf{text-align:center;padding:96px 0 120px}
+.nf h1{font-size:clamp(4rem,14vw,8rem);line-height:1;margin:0 0 12px;background:linear-gradient(90deg,#ff5fa2,#7b5cff,#3d8bff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.nf p{color:var(--muted);font-size:1.1rem;margin:0 0 28px}
+.nf .btn{background:var(--fg);color:var(--bg)}

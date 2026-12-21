@@ -19,39 +19,41 @@
 <link rel="icon" type="image/png" href="/img/favicon-64.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#f7f6f3">
+<script>(function(){var l=null;try{l=localStorage.getItem('lang')}catch(e){}
+if(!l)l=/^zh/i.test(navigator.language||'')?'zh':'en';if(l==='en')document.documentElement.classList.add('en')})();</script>
 <link rel="stylesheet" href="/style.css">
 </head>
 <body class="page-ink">
 <header class="nav"><div class="wrap">
   <a class="logo" href="/"><i></i>lazylab</a>
-  <nav><a href="/#games">遊戲</a><a href="mailto:lazylab.games@gmail.com">聯絡</a></nav>
+  <nav><a href="/#games"><span class="zh">遊戲</span><span class="en">Games</span></a><a href="mailto:lazylab.games@gmail.com"><span class="zh">聯絡</span><span class="en">Contact</span></a><button class="lang" type="button" onclick="var e=document.documentElement.classList.toggle('en');try{localStorage.setItem('lang',e?'en':'zh')}catch(x){}"><span class="zh">EN</span><span class="en">中文</span></button></nav>
 </div></header>
 
 <main class="wrap">
   <section class="ink-hero">
     <div>
       <img class="icon" src="/img/ink_icon.png" alt="">
-      <h1>墨線防衛隊</h1>
-      <p class="tag">INKANO · 用墨線改變蟲子的路，守住你的陣地。</p>
+      <h1><span class="zh">墨線防衛隊</span><span class="en">INKANO</span></h1>
+      <p class="tag"><span class="zh">INKANO · 用墨線改變蟲子的路，守住你的陣地。</span><span class="en">Reroute the bugs with ink lines and hold your ground.</span></p>
       <div class="dl">
         <a class="android" href="https://github.com/kmmk42000/kmmk42000.github.io/releases/latest/download/INKANO.apk">
-          <b>Android 下載</b><span>APK · 約 55MB · Android 7.1 以上</span></a>
+          <b><span class="zh">Android 下載</span><span class="en">Download for Android</span></b><span><span class="zh">APK · 約 55MB · Android 7.1 以上</span><span class="en">APK · about 55MB · Android 7.1+</span></span></a>
         <a class="ios" href="https://testflight.apple.com/join/PJdkrkdj">
-          <b>iPhone 試玩</b><span>透過 TestFlight 加入</span></a>
+          <b><span class="zh">iPhone 試玩</span><span class="en">Play on iPhone</span></b><span><span class="zh">透過 TestFlight 加入</span><span class="en">Join via TestFlight</span></span></a>
       </div>
-      <p class="ver">目前版本 1.0 (1) · 2026 年 12 月 21 日更新</p>
+      <p class="ver"><span class="zh">目前版本 1.0 (1) · 2026 年 12 月 21 日更新</span><span class="en">Version 1.0 (1) · Updated Dec 21, 2026</span></p>
     </div>
     <div class="shot-side"><div class="phone"><img src="/img/ink_shot.webp" alt=""></div></div>
   </section>
 
-  <h2 class="section-title">Android 安裝三步驟</h2>
+  <h2 class="section-title"><span class="zh">Android 安裝三步驟</span><span class="en">Install on Android in 3 steps</span></h2>
   <div class="steps">
-    <div class="step"><em>1</em><p>用 Android 手機點「Android 下載」。</p></div>
-    <div class="step"><em>2</em><p>打開檔案，允許「安裝不明來源的應用程式」。</p></div>
-    <div class="step"><em>3</em><p>Play 安全防護跳警告時，選「仍要安裝」。</p></div>
+    <div class="step"><em>1</em><p><span class="zh">用 Android 手機點「Android 下載」。</span><span class="en">On your Android phone, tap “Download for Android”.</span></p></div>
+    <div class="step"><em>2</em><p><span class="zh">打開檔案，允許「安裝不明來源的應用程式」。</span><span class="en">Open the file and allow “Install unknown apps”.</span></p></div>
+    <div class="step"><em>3</em><p><span class="zh">Play 安全防護跳警告時，選「仍要安裝」。</span><span class="en">If Play Protect warns you, choose “Install anyway”.</span></p></div>
   </div>
-  <p class="note">iPhone：先從 App Store 安裝 TestFlight，再點「iPhone 試玩」。出新版時回到這頁重新安裝，進度會保留。</p>
-  <p class="note">有問題或建議，寫信到 <a href="mailto:lazylab.games@gmail.com">lazylab.games@gmail.com</a> · <a href="/privacy/inkano/">隱私政策</a></p>
+  <p class="note"><span class="zh">iPhone：先從 App Store 安裝 TestFlight，再點「iPhone 試玩」。出新版時回到這頁重新安裝，進度會保留。</span><span class="en">iPhone: install TestFlight from the App Store first, then tap “Play on iPhone”. When a new version is out, come back here and reinstall. Your progress is kept.</span></p>
+  <p class="note"><span class="zh">有問題或建議，寫信到</span><span class="en">Questions or ideas? Email</span> <a href="mailto:lazylab.games@gmail.com">lazylab.games@gmail.com</a> · <a href="/privacy/inkano/"><span class="zh">隱私政策</span><span class="en">Privacy Policy</span></a></p>
 </main>
 <script>
 (function(){
@@ -61,7 +63,7 @@
   if(!k) return;
   d.classList.add('is-'+k);
   var a=document.querySelector('.dl a.'+k), t=document.createElement('i');
-  t.textContent='你的手機'; a.appendChild(t);
+  t.innerHTML='<span class="zh">你的手機</span><span class="en">Your phone</span>'; a.appendChild(t);
 })();
 </script>
 <footer style="border-color:#ddd6c7"><div class="wrap"><span>© 2026 lazylab</span></div></footer>

@@ -19,18 +19,20 @@
 <link rel="icon" type="image/png" href="/img/favicon-64.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#f7f6f3">
+<script>(function(){var l=null;try{l=localStorage.getItem('lang')}catch(e){}
+if(!l)l=/^zh/i.test(navigator.language||'')?'zh':'en';if(l==='en')document.documentElement.classList.add('en')})();</script>
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
 <header class="nav"><div class="wrap">
   <a class="logo" href="/"><i></i>lazylab</a>
-  <nav><a href="#games">遊戲</a><a href="mailto:lazylab.games@gmail.com">聯絡</a></nav>
+  <nav><a href="#games"><span class="zh">遊戲</span><span class="en">Games</span></a><a href="mailto:lazylab.games@gmail.com"><span class="zh">聯絡</span><span class="en">Contact</span></a><button class="lang" type="button" onclick="var e=document.documentElement.classList.toggle('en');try{localStorage.setItem('lang',e?'en':'zh')}catch(x){}"><span class="zh">EN</span><span class="en">中文</span></button></nav>
 </div></header>
 
 <main class="wrap">
   <section class="hero">
-    <h1>小小的遊戲，<br><span>大大的樂趣。</span></h1>
-    <p>有空時做的手機小遊戲。</p>
+    <h1><span class="zh">小小的遊戲，<br><span class="g">大大的樂趣。</span></span><span class="en">Small games,<br><span class="g">big fun.</span></span></h1>
+    <p><span class="zh">有空時做的手機小遊戲。</span><span class="en">Little mobile games made in my spare time.</span></p>
   </section>
 
   <section class="games" id="games">
@@ -38,28 +40,28 @@
       <div class="info">
         <img class="icon" src="/img/bh_icon.png" alt="">
         <h2>Block Hitter</h2>
-        <p class="tag">可愛療癒的打磚塊</p>
-        <p class="desc">彈跳、連擊、收集星星。一顆會笑的球，陪你打完上百個關卡。</p>
+        <p class="tag"><span class="zh">可愛療癒的打磚塊</span><span class="en">A cute, cozy brick breaker</span></p>
+        <p class="desc"><span class="zh">彈跳、連擊、收集星星。一顆會笑的球，陪你打完上百個關卡。</span><span class="en">Bounce, combo and collect stars. A smiling ball keeps you company through hundreds of levels.</span></p>
         <div class="btns">
           <a class="btn" href="https://apps.apple.com/app/id6791591580">App Store</a>
           <a class="btn" href="https://play.google.com/store/apps/details?id=com.lazylab.BlockHitter">Google Play</a>
         </div>
-        <div class="small-links"><a href="/privacy/blockhitter/">隱私政策</a></div>
+        <div class="small-links"><a href="/privacy/blockhitter/"><span class="zh">隱私政策</span><span class="en">Privacy Policy</span></a></div>
       </div>
       <div class="shot"><div class="phone"><img src="/img/bh_shot.webp" alt=""></div></div>
     </article>
 
     <article class="game ink">
-      <span class="badge">試玩中</span>
+      <span class="badge"><span class="zh">試玩中</span><span class="en">In playtest</span></span>
       <div class="info">
         <img class="icon" src="/img/ink_icon.png" alt="">
-        <h2>墨線防衛隊</h2>
-        <p class="tag">INKANO · 畫線擋蟲的塔防</p>
-        <p class="desc">用墨線改變蟲子的路線，擺好砲塔守住陣地。經典、戰術、無盡三種玩法。</p>
+        <h2><span class="zh">墨線防衛隊</span><span class="en">INKANO</span></h2>
+        <p class="tag"><span class="zh">INKANO · 畫線擋蟲的塔防</span><span class="en">Draw lines, stop bugs: tower defense</span></p>
+        <p class="desc"><span class="zh">用墨線改變蟲子的路線，擺好砲塔守住陣地。經典、戰術、無盡三種玩法。</span><span class="en">Reroute the bugs with ink lines and place turrets to hold your ground. Classic, Tactical and Endless modes.</span></p>
         <div class="btns">
-          <a class="btn" href="/inkano/">免費試玩</a>
+          <a class="btn" href="/inkano/"><span class="zh">免費試玩</span><span class="en">Play free</span></a>
         </div>
-        <div class="small-links"><a href="/privacy/inkano/">隱私政策</a></div>
+        <div class="small-links"><a href="/privacy/inkano/"><span class="zh">隱私政策</span><span class="en">Privacy Policy</span></a></div>
       </div>
       <div class="shot"><div class="phone"><img src="/img/ink_shot.webp" alt=""></div></div>
     </article>
@@ -68,7 +70,7 @@
 
 <footer><div class="wrap">
   <span>© 2026 lazylab</span>
-  <span>聯絡 <a href="mailto:lazylab.games@gmail.com">lazylab.games@gmail.com</a></span>
+  <span><span class="zh">聯絡</span><span class="en">Contact</span> <a href="mailto:lazylab.games@gmail.com">lazylab.games@gmail.com</a></span>
 </div></footer>
 </body>
 </html>
