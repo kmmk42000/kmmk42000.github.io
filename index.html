@@ -20,20 +20,48 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#f7f6f3">
 <script>(function(){var l=null;try{l=localStorage.getItem('lang')}catch(e){}
-if(!l)l=/^zh/i.test(navigator.language||'')?'zh':'en';if(l==='en')document.documentElement.classList.add('en')})();</script>
+if(!l)l=/^zh/i.test(navigator.language||'')?'zh':'en';if(l==='en'){document.documentElement.classList.add('en');document.documentElement.lang='en'}})();</script>
 <style>html.en .zh,html:not(.en) .en{display:none}</style>
-<link rel="stylesheet" href="/style.css?v=3">
+<link rel="stylesheet" href="/style.css?v=4">
+<link rel="stylesheet" href="/home.css">
 </head>
-<body>
+<body class="home">
 <header class="nav"><div class="wrap">
   <a class="logo" href="/"><i></i>lazylab</a>
-  <nav><a href="#games"><span class="zh">遊戲</span><span class="en">Games</span></a><a href="mailto:lazylab.games@gmail.com"><span class="zh">聯絡</span><span class="en">Contact</span></a><button class="lang" type="button" onclick="var e=document.documentElement.classList.toggle('en');try{localStorage.setItem('lang',e?'en':'zh')}catch(x){}"><span class="zh">EN</span><span class="en">中文</span></button></nav>
+  <nav><a href="#games"><span class="zh">遊戲</span><span class="en">Games</span></a><a href="mailto:lazylab.games@gmail.com"><span class="zh">聯絡</span><span class="en">Contact</span></a><button class="lang" type="button" onclick="var e=document.documentElement.classList.toggle('en');document.documentElement.lang=e?'en':'zh-Hant';try{localStorage.setItem('lang',e?'en':'zh')}catch(x){}"><span class="zh">EN</span><span class="en">中文</span></button></nav>
 </div></header>
 
 <main class="wrap">
   <section class="hero">
+    <div class="intro">
     <h1><span class="zh">小小的遊戲，<br><span class="g">大大的樂趣。</span></span><span class="en">Small games,<br><span class="g">big fun.</span></span></h1>
-    <p><span class="zh">有空時做的手機小遊戲。</span><span class="en">Little mobile games made in my spare time.</span></p>
+    <p><span class="zh">一個人的遊戲工作室，做些讓人<br>忍不住再玩一次的遊戲。</span><span class="en">A one-person studio making little games you’ll want to play just one more time.</span></p>
+    </div>
+    <svg class="playground" viewBox="0 0 460 280" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <filter id="pencil" x="-5%" width="110%" y="-50%" height="200%">
+          <feTurbulence baseFrequency=".55" numOctaves="3" result="grain"/>
+          <feDisplacementMap in="SourceGraphic" in2="grain" scale="4"/>
+        </filter>
+        <g id="beetle" stroke="#201d20" stroke-width="3.6" stroke-linecap="round" fill="#faf6ef">
+          <path d="M-9 -19q-14 -9 -18 0m16 4q-10 -3 -13 8m17 -3q-10 1 -10 10M7 -12Q17 -9 16 0m-3 -15q13 1 12 9m-12 -14q13 -4 15 6M8 -34q1 -16 15 -18M4 -35q-7 -18 -3 -21" fill="none"/>
+          <ellipse cx="8" cy="-36" rx="9" ry="8"/>
+          <path d="M6 -38v1m6 -1v1" stroke-width="2.6"/>
+          <ellipse cy="-17" rx="14" ry="17" transform="rotate(29 0 -17)"/>
+          <path d="M-10 -27L13 -15" stroke-width="2.6"/>
+        </g>
+      </defs>
+      <g aria-hidden="true">
+        <path id="trail" d="M16 248C66 235 99 245 151 233S218 209 274 220S368 198 443 192" fill="none" stroke="#252125" stroke-linecap="round" stroke-width="4" filter="url(#pencil)"/>
+        <g id="walker" transform="translate(105 237)"><use href="#beetle"/></g>
+        <path id="trace" d="M182 161 Q226 57 284 52" stroke="#26232b" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="4 10"/>
+        <g id="ball" transform="translate(284 52)" stroke="#16141a" stroke-width="3">
+          <circle r="17" fill="#fffdf9"/>
+          <path d="M-5 -4v2m10 -2v2m-10 6q5 6 10 0" fill="none" stroke-linecap="round" stroke-width="2.5"/>
+        </g>
+      </g>
+    </svg>
+    <script defer src="/home.js"></script>
   </section>
 
   <section class="games" id="games">
@@ -41,11 +69,10 @@ if(!l)l=/^zh/i.test(navigator.language||'')?'zh':'en';if(l==='en')document.docum
       <div class="info">
         <img class="icon" src="/img/bh_icon.png" alt="">
         <h2>Block Hitter</h2>
-        <p class="tag"><span class="zh">可愛療癒的打磚塊</span><span class="en">A cute, cozy brick breaker</span></p>
-        <p class="desc"><span class="zh">彈跳、連擊、收集星星。一顆會笑的球，陪你打完上百個關卡。</span><span class="en">Bounce, combo and collect stars. A smiling ball keeps you company through hundreds of levels.</span></p>
+        <p class="desc"><span class="zh">彈跳、連擊、收集星星。</span><span class="en">Bounce, combo and collect stars.</span></p>
         <div class="btns">
-          <a class="btn" href="https://apps.apple.com/app/id6791591580">App Store</a>
-          <a class="btn" href="https://play.google.com/store/apps/details?id=com.lazylab.BlockHitter">Google Play</a>
+          <a class="btn" href="https://apps.apple.com/app/id6791591580"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M16.8 1c.2 2.6-2 5.2-4.5 5.1C12 3.5 14.5 1.2 16.8 1ZM21 17c-.5 1.8-2.8 6-5 6-1.4 0-2.1-.9-3.9-.9-1.7 0-2.6.9-4 .9C5 23 2 16.6 2 12.5 2 8 5 6.3 7.6 6.3c1.7 0 3.2 1.1 4.5 1.1 1.1 0 3-1.3 5-1.2 1.5 0 3.2.6 4.3 2.2-4.3 2.6-3.5 7.1-.4 8.6Z"/></svg>App Store</a>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.lazylab.BlockHitter"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="#4285f4" d="M2 1v22l12-11Z"/><path fill="#34a853" d="M2 1q1-1 3 0l12 7-4 5Z"/><path fill="#ea4335" d="M2 23q1 1 3 0l12-7-4-4Z"/><path fill="#fbbc04" d="m13 12 4-4 5 3q2 1 0 2l-5 3Z"/></svg>Google Play</a>
         </div>
         <div class="small-links"><a href="/privacy/blockhitter/"><span class="zh">隱私政策</span><span class="en">Privacy Policy</span></a></div>
       </div>
@@ -53,16 +80,15 @@ if(!l)l=/^zh/i.test(navigator.language||'')?'zh':'en';if(l==='en')document.docum
     </article>
 
     <article class="game ink">
-      <span class="badge"><span class="zh">試玩中</span><span class="en">In playtest</span></span>
       <div class="info">
         <img class="icon" src="/img/ink_icon.png" alt="">
-        <h2><span class="zh">墨線防衛隊</span><span class="en">INKANO</span></h2>
-        <p class="tag"><span class="zh">INKANO · 畫線擋蟲的塔防</span><span class="en">Draw lines, stop bugs: tower defense</span></p>
-        <p class="desc"><span class="zh">用墨線改變蟲子的路線，擺好砲塔守住陣地。經典、戰術、無盡三種玩法。</span><span class="en">Reroute the bugs with ink lines and place turrets to hold your ground. Classic, Tactical and Endless modes.</span></p>
+        <h2><span class="zh">墨線防衛隊</span><span class="en">INKANO</span><span class="badge"><span class="zh">試玩中</span><span class="en">In playtest</span></span></h2>
+        <p class="desc"><span class="zh">畫出墨線，改變蟲群的路線。</span><span class="en">Draw ink lines to reroute the bugs.</span></p>
         <div class="btns">
-          <a class="btn" href="/inkano/"><span class="zh">免費試玩</span><span class="en">Play free</span></a>
+          <a class="btn" href="/inkano/"><span class="zh">免費試玩</span><span class="en">Play free</span><span aria-hidden="true">↗</span></a>
         </div>
         <div class="small-links"><a href="/privacy/inkano/"><span class="zh">隱私政策</span><span class="en">Privacy Policy</span></a></div>
+        <svg class="march" viewBox="0 0 390 78" aria-hidden="true"><path d="M4 70 Q70 55 140 64T290 50T385 43" fill="none" stroke="#282422" stroke-width="4" filter="url(#pencil)"/><use href="#beetle" transform="translate(126 62) scale(.85)"/></svg>
       </div>
       <div class="shot"><div class="phone"><img src="/img/ink_shot.webp" alt=""></div></div>
     </article>

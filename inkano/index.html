@@ -18,55 +18,124 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="/img/favicon-64.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#f7f6f3">
+<meta name="theme-color" content="#fffaf4">
 <script>(function(){var l=null;try{l=localStorage.getItem('lang')}catch(e){}
-if(!l)l=/^zh/i.test(navigator.language||'')?'zh':'en';if(l==='en')document.documentElement.classList.add('en')})();</script>
+if(!l)l=/^zh/i.test(navigator.language||'')?'zh':'en';if(l==='en'){document.documentElement.classList.add('en');document.documentElement.lang='en'}})();</script>
 <style>html.en .zh,html:not(.en) .en{display:none}</style>
-<link rel="stylesheet" href="/style.css?v=3">
+<link rel="stylesheet" href="/style.css?v=5">
+<link rel="stylesheet" href="/home.css">
 </head>
-<body class="page-ink">
+<body class="home download">
 <header class="nav"><div class="wrap">
   <a class="logo" href="/"><i></i>lazylab</a>
-  <nav><a href="/#games"><span class="zh">遊戲</span><span class="en">Games</span></a><a href="mailto:lazylab.games@gmail.com"><span class="zh">聯絡</span><span class="en">Contact</span></a><button class="lang" type="button" onclick="var e=document.documentElement.classList.toggle('en');try{localStorage.setItem('lang',e?'en':'zh')}catch(x){}"><span class="zh">EN</span><span class="en">中文</span></button></nav>
+  <nav><a href="/#games"><span class="zh">遊戲</span><span class="en">Games</span></a><a href="mailto:lazylab.games@gmail.com"><span class="zh">聯絡</span><span class="en">Contact</span></a><button class="lang" type="button" onclick="var e=document.documentElement.classList.toggle('en');document.documentElement.lang=e?'en':'zh-Hant';try{localStorage.setItem('lang',e?'en':'zh')}catch(x){}"><span class="zh">EN</span><span class="en">中文</span></button></nav>
 </div></header>
 
 <main class="wrap">
-  <section class="ink-hero">
-    <div>
-      <img class="icon" src="/img/ink_icon.png" alt="">
-      <h1><span class="zh">墨線防衛隊</span><span class="en">INKANO</span></h1>
-      <p class="tag"><span class="zh">INKANO · 用墨線改變蟲子的路，守住你的陣地。</span><span class="en">Reroute the bugs with ink lines and hold your ground.</span></p>
-      <div class="dl">
-        <a class="android" href="https://github.com/kmmk42000/kmmk42000.github.io/releases/latest/download/INKANO.apk">
-          <b><span class="zh">Android 下載</span><span class="en">Download for Android</span></b><span><span class="zh">APK · 約 55MB · Android 7.1 以上</span><span class="en">APK · about 55MB · Android 7.1+</span></span></a>
-        <a class="ios" href="https://testflight.apple.com/join/PJdkrkdj">
-          <b><span class="zh">iPhone 試玩</span><span class="en">Play on iPhone</span></b><span><span class="zh">透過 TestFlight 加入</span><span class="en">Join via TestFlight</span></span></a>
+  <section class="poster" aria-labelledby="game-title">
+    <div class="pitch">
+      <div class="identity">
+        <img width="76" height="76" src="/img/ink_icon.png" alt="">
+        <span class="zh">INKANO</span>
+        <span class="stamp"><span class="zh">試玩中</span><span class="en">In playtest</span></span>
       </div>
-      <p class="ver"><span class="zh">目前版本 1.0 (1) · 2026 年 12 月 21 日更新</span><span class="en">Version 1.0 (1) · Updated Dec 21, 2026</span></p>
+      <h1 id="game-title"><span class="zh">墨線防衛隊</span><span class="en">INKANO</span></h1>
+      <p><span class="zh">畫出墨線，讓蟲群繞遠路。<br>在轉角架好砲塔，守住最後一道防線。</span><span class="en">Draw ink lines to make the bugs take the long way. Place turrets at the bends and hold the line.</span></p>
     </div>
-    <div class="shot-side"><div class="phone"><img src="/img/ink_shot.webp" alt=""></div></div>
+    <div class="device">
+      <a href="/img/ink_shot.webp">
+        <img src="/img/ink_shot.webp" width="640" height="1136" alt="墨線防衛隊遊戲畫面 · INKANO gameplay">
+      </a>
+    </div>
+    <div class="try">
+      <div class="platforms">
+        <a class="android" href="https://github.com/kmmk42000/kmmk42000.github.io/releases/latest/download/INKANO.apk">
+          <svg aria-hidden="true" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="M14 3v15m-6-6 6 6 6-6M4 18v5h20v-5"/></svg>
+          <b><span class="zh">Android 下載</span><span class="en">Android APK</span></b>
+        </a>
+        <a class="ios" href="https://testflight.apple.com/join/PJdkrkdj">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M16.8 1c.2 2.6-2 5.2-4.5 5.1C12 3.5 14.5 1.2 16.8 1ZM21 17c-.5 1.8-2.8 6-5 6-1.4 0-2.1-.9-3.9-.9-1.7 0-2.6.9-4 .9C5 23 2 16.6 2 12.5 2 8 5 6.3 7.6 6.3c1.7 0 3.2 1.1 4.5 1.1 1.1 0 3-1.3 5-1.2 1.5 0 3.2.6 4.3 2.2-4.3 2.6-3.5 7.1-.4 8.6Z"/></svg>
+          <b><span class="zh">iPhone 試玩</span><span class="en">Try on iPhone</span></b>
+        </a>
+      </div>
+      <p class="release"><span class="zh">免費試玩 · 版本 1.0 (1) · 2026 年 12 月 21 日更新</span><span class="en">Free playtest · v1.0 (1) · Updated Dec 21, 2026</span></p>
+    </div>
+    <svg class="parade" viewBox="0 0 520 106" aria-hidden="true">
+      <defs>
+        <filter id="pencil" x="-5%" width="110%" y="-50%" height="200%">
+          <feTurbulence baseFrequency=".55" numOctaves="3" result="grain"/>
+          <feDisplacementMap in="SourceGraphic" in2="grain" scale="4"/>
+        </filter>
+        <g id="beetle" stroke="#201d20" stroke-width="3.6" stroke-linecap="round" fill="#faf6ef">
+          <path d="M-9 -19q-14 -9 -18 0m16 4q-10 -3 -13 8m17 -3q-10 1 -10 10M7 -12Q17 -9 16 0m-3 -15q13 1 12 9m-12 -14q13 -4 15 6M8 -34q1 -16 15 -18M4 -35q-7 -18 -3 -21" fill="none"/>
+          <ellipse cx="8" cy="-36" rx="9" ry="8"/>
+          <path d="M6 -38v1m6 -1v1" stroke-width="2.6"/>
+          <ellipse cy="-17" rx="14" ry="17" transform="rotate(29 0 -17)"/>
+          <path d="M-10 -27L13 -15" stroke-width="2.6"/>
+        </g>
+      </defs>
+      <path d="M4 90Q62 77 129 84T270 77T416 66L513 65" stroke="#211d1a" stroke-width="4" fill="none" stroke-linecap="round" filter="url(#pencil)"/>
+      <g class="patrol"><g class="scuttle"><use href="#beetle"/></g></g>
+      <g transform="translate(445 10)" stroke="#201d20" stroke-width="3" stroke-linejoin="round" fill="#fff9ee">
+        <path d="M0 54h61l-5-13H5Z"/><circle cx="30" cy="28" r="16"/>
+        <path d="M25 22 -6 12 -10 23 22 32Z"/><circle cx="31" cy="28" r="5" fill="#242021"/>
+        <path d="M49 40V-3" stroke-linecap="round"/><path d="M49-3q9-5 22 1v13q-12-5-22-1Z" fill="#cb382e"/>
+      </g>
+      <path d="m423 16-5-10m-2 18-11-4m12 15-12 3" stroke="#cb382e" stroke-width="3" stroke-linecap="round"/>
+    </svg>
   </section>
 
-  <h2 class="section-title"><span class="zh">Android 安裝三步驟</span><span class="en">Install on Android in 3 steps</span></h2>
-  <div class="steps">
-    <div class="step"><em>1</em><p><span class="zh">用 Android 手機點「Android 下載」。</span><span class="en">On your Android phone, tap “Download for Android”.</span></p></div>
-    <div class="step"><em>2</em><p><span class="zh">打開檔案，允許「安裝不明來源的應用程式」。</span><span class="en">Open the file and allow “Install unknown apps”.</span></p></div>
-    <div class="step"><em>3</em><p><span class="zh">Play 安全防護跳警告時，選「仍要安裝」。</span><span class="en">If Play Protect warns you, choose “Install anyway”.</span></p></div>
-  </div>
-  <p class="note"><span class="zh">iPhone：先從 App Store 安裝 TestFlight，再點「iPhone 試玩」。出新版時回到這頁重新安裝，進度會保留。</span><span class="en">iPhone: install TestFlight from the App Store first, then tap “Play on iPhone”. When a new version is out, come back here and reinstall. Your progress is kept.</span></p>
-  <p class="note"><span class="zh">有問題或建議，寫信到</span><span class="en">Questions or ideas? Email</span> <a href="mailto:lazylab.games@gmail.com">lazylab.games@gmail.com</a> · <a href="/privacy/inkano/"><span class="zh">隱私政策</span><span class="en">Privacy Policy</span></a></p>
+  <section class="guide">
+    <div class="guide-title">
+      <h2><span class="zh">安裝教學</span><span class="en">How to install</span></h2>
+      <div class="picker" hidden>
+        <button type="button" aria-controls="android-guide">Android</button>
+        <button type="button" aria-controls="ios-guide">iPhone</button>
+      </div>
+    </div>
+    <ol id="android-guide" aria-label="Android">
+      <li><b><span class="zh">下載 APK</span><span class="en">Get the APK</span></b>
+        <p><span class="zh">用手機點「Android 下載」。檔案約 55 MB，支援 Android 7.1 以上的 64 位元 ARM 裝置。</span><span class="en">Tap “Android APK” on a 64-bit ARM phone with Android 7.1 or later. The file is about 55 MB.</span></p></li>
+      <li><b><span class="zh">確認檔案來源</span><span class="en">Check the source</span></b>
+        <p><span class="zh">打開從本站連到 GitHub 下載的 INKANO.apk。若系統警告檔案可能有害，請停止安裝並聯絡我們。</span><span class="en">Open INKANO.apk from our GitHub link. If you see a harmful app warning, stop and contact us.</span></p></li>
+      <li><b><span class="zh">安裝並開啟</span><span class="en">Install and play</span></b>
+        <p><span class="zh">依照手機提示完成安裝，點「開啟」，畫下你的第一條墨線。</span><span class="en">Follow the prompts to install. Tap Open and draw your first ink line.</span></p></li>
+    </ol>
+    <ol id="ios-guide" aria-label="iPhone">
+      <li><b><span class="zh">安裝 TestFlight</span><span class="en">Get TestFlight</span></b>
+        <p><span class="zh">先在 iPhone 的 App Store 搜尋並安裝 Apple 的 TestFlight。</span><span class="en">Install Apple’s TestFlight from the App Store on your iPhone.</span></p></li>
+      <li><b><span class="zh">加入試玩</span><span class="en">Join the playtest</span></b>
+        <p><span class="zh">回到這一頁，點「iPhone 試玩」，在 TestFlight 中接受邀請。</span><span class="en">Return here, tap “Try on iPhone” and accept the invitation in TestFlight.</span></p></li>
+      <li><b><span class="zh">安裝並開啟</span><span class="en">Install and play</span></b>
+        <p><span class="zh">在 TestFlight 裡點「安裝」。完成後點「開啟」，開始守衛陣地。</span><span class="en">Tap Install in TestFlight, then Open to start defending your base.</span></p></li>
+    </ol>
+  </section>
 </main>
+<footer><div class="wrap">
+  <span>© 2026 lazylab</span>
+  <a href="/privacy/inkano/"><span class="zh">隱私政策</span><span class="en">Privacy Policy</span></a>
+  <a href="mailto:lazylab.games@gmail.com">lazylab.games@gmail.com</a>
+</div></footer>
 <script>
-(function(){
-  var ua=navigator.userAgent, d=document.documentElement, k=null;
-  if(/android/i.test(ua)) k='android';
-  else if(/iphone|ipad|ipod/i.test(ua)||(/macintosh/i.test(ua)&&navigator.maxTouchPoints>1)) k='ios';
-  if(!k) return;
-  d.classList.add('is-'+k);
-  var a=document.querySelector('.dl a.'+k), t=document.createElement('i');
-  t.innerHTML='<span class="zh">你的手機</span><span class="en">Your phone</span>'; a.appendChild(t);
-})();
+const picker = document.querySelector('.picker');
+function selectGuide(platform) {
+  for (const button of picker.children) {
+    const guide = document.getElementById(button.getAttribute('aria-controls'));
+    const active = guide.id === platform + '-guide';
+    button.setAttribute('aria-pressed', String(active));
+    guide.hidden = !active;
+  }
+}
+for (const button of picker.children) {
+  button.onclick = () => selectGuide(button.getAttribute('aria-controls').split('-')[0]);
+}
+const apple = /iphone|ipad|ipod/i.test(navigator.userAgent) ||
+  (/macintosh/i.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+const links = document.querySelector('.platforms');
+if (apple) links.prepend(links.querySelector('.ios'));
+for (const link of links.children) link.addEventListener('click', () => selectGuide(link.className));
+selectGuide(apple ? 'ios' : 'android');
+picker.hidden = false;
 </script>
-<footer style="border-color:#ddd6c7"><div class="wrap"><span>© 2026 lazylab</span></div></footer>
 </body>
 </html>
