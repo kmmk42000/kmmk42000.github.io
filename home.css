@@ -16,7 +16,7 @@
 .brick:focus-visible rect:last-child{stroke:var(--fg);stroke-width:3px}
 .brick.gone rect:last-child{transform:scale(.18) rotate(20deg);opacity:0}
 .games{scroll-margin-top:96px;gap:20px;padding-bottom:42px}
-.home .game{grid-template-columns:56% 44%;min-height:0;isolation:isolate}
+.home .game{grid-template-columns:56% 44%;min-height:0;isolation:isolate;scroll-margin-top:96px}
 .home .info{display:grid;align-content:center;justify-content:start;grid-template-columns:auto 1fr;column-gap:22px;align-items:center;padding:48px 0 48px 9%;z-index:1}
 .home .icon{grid-row:1/3;width:clamp(84px,10vw,122px);height:auto;border-radius:24%;margin:0;box-shadow:0 6px 12px #28134d30;outline:1.5px solid #ffffffdc}
 .home h2{font-size:clamp(2rem,4.1vw,3.25rem);align-self:end;font-weight:850;letter-spacing:-.045em;display:flex;align-items:center;gap:14px}
@@ -40,6 +40,18 @@
 .home .ink .btn{border-radius:40px;padding-inline:42px;gap:18px}
 .home .ink .info{padding-bottom:94px}
 .march{position:absolute;bottom:9px;left:5%;width:39%;pointer-events:none}
+.ai{color:#5f4354;background:radial-gradient(ellipse at 100% 0,#ffe9c9,transparent 55%),linear-gradient(115deg,#ffd3dc,#ffe7dc 52%,#c9ede2)}
+.home .btn.pk{background:#f79bae;color:#5f2a3e;box-shadow:0 5px 0 #de7a92;border-radius:18px;font-weight:800}
+.home .ai .stores .btn{background:#fffcf8;color:#2a2228;border-radius:18px}
+.home .ai .stores .soon{color:#856474;box-shadow:inset 0 0 0 2px #f0dad3}
+.home .ai .desc{text-wrap:balance}
+.btn.soon:hover{transform:none}
+.stores{display:contents}
+.home .ai .info{padding-bottom:108px}
+.crew{position:absolute;left:9%;bottom:-16px;display:flex;align-items:flex-end;gap:10px;pointer-events:none}
+.crew img{display:block;width:62px;height:auto}
+.home .ai .phone{background:#fffcf8;border-color:#f0dad3;transform:rotate(7deg)}
+.home .phone img{height:auto}
 .home footer{padding:22px 0 32px}
 @media(prefers-color-scheme:dark){
  .home{--bg:#18161e;--fg:#faf6f0}
@@ -73,7 +85,8 @@
  .home .ink .badge{font-size:.69rem;padding:3px 4px}
  .home .shot{height:300px;padding-top:22px}
  .home .phone{width:215px}
- .march{display:none}
+ .home .ai .info{padding-bottom:0}
+ .march,.crew{display:none}
 }
 @media(prefers-reduced-motion:reduce){
  .home *,.home *::before,.home *::after{animation:none!important;transition:none!important}
