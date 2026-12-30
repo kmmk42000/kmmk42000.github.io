@@ -83,7 +83,7 @@ if(!l)l=/^zh/i.test(navigator.language||'')?'zh':'en';if(l==='en'){document.docu
 <style>html.en .zh,html:not(.en) .en{display:none}</style>
 <link rel="stylesheet" href="/style.css?v=5">
 <link rel="stylesheet" href="/home.css?v=5">
-<link rel="stylesheet" href="/game.css">
+<link rel="stylesheet" href="/game.css?v=2">
 </head>
 <body class="home gamepage">
 <header class="nav"><div class="wrap">
@@ -109,6 +109,18 @@ if(!l)l=/^zh/i.test(navigator.language||'')?'zh':'en';if(l==='en'){document.docu
       </div>
       <button class="close" id="close" type="button" aria-label="關閉試玩 / Close demo" hidden><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M4 4l12 12M16 4L4 16" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></button>
     </div>
+  </section>
+
+  <section class="film" aria-labelledby="film-title">
+    <div class="frame" id="film">
+      <video width="720" height="1280" preload="none" muted playsinline aria-labelledby="film-title"></video>
+      <button type="button" aria-label="播放或暫停影片 / Play or pause the video"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M6 3.5v17a1.2 1.2 0 0 0 1.8 1L22 13a1.2 1.2 0 0 0 0-2L7.8 2.5A1.2 1.2 0 0 0 6 3.5Z"/></svg></button>
+    </div>
+    <div class="words">
+      <h2 id="film-title"><span class="zh">23 秒看怎麼玩</span><span class="en">How to play in 23 seconds</span></h2>
+      <p><span class="zh">一樣的動物就在旁邊，<br>往哪邊滑，差很多。</span><span class="en">The match is right there.<br>It matters which way you swipe.</span></p>
+    </div>
+    <button class="btn" id="film-sound" type="button"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" d="M3 9.5v5h4l5 4.5V5L7 9.5Z"/><path class="wave" d="M16 9a4.2 4.2 0 0 1 0 6m2.8-9a8.5 8.5 0 0 1 0 12"/><path class="cross" d="m16.5 9.5 5 5m0-5-5 5"/></svg><span class="off"><span class="zh">開聲音</span><span class="en">Sound on</span></span><span class="is-on"><span class="zh">關聲音</span><span class="en">Sound off</span></span></button>
   </section>
 
   <section class="look">
@@ -149,5 +161,6 @@ if(!l)l=/^zh/i.test(navigator.language||'')?'zh':'en';if(l==='en'){document.docu
 </div></footer>
 <script src="/animalisland/stores.js"></script>
 <script src="/play.js?v=2"></script>
+<script src="/animalisland/film.js"></script>
 </body>
 </html>

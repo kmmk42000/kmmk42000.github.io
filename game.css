@@ -20,6 +20,18 @@ button.btn{font-family:inherit;border:0;cursor:pointer}
 .close{position:absolute;z-index:1;left:-60px;top:4px;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:#fffcf8;color:#5f4354;display:grid;place-items:center;cursor:pointer;box-shadow:0 3px 10px #5f435440}
 .close[hidden]{display:none}
 .close svg{width:18px;height:18px;fill:none}
+/* the film: the picture beside the words on a computer, below them on a phone */
+.film{display:grid;grid-template:"video words" 1fr "video sound" 1fr/auto 1fr;column-gap:7%;margin-top:46px;padding-left:7%}
+.film .frame{grid-area:video;position:relative;width:min(300px,34vw);border-radius:38px;padding:7px}
+.film video{display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:30px;background:#ffdfe1}
+.film .frame button{position:absolute;inset:0;width:100%;padding:0;border:0;background:none;color:#fff;display:grid;place-items:center;cursor:pointer;border-radius:inherit}
+.film .frame svg{width:76px;height:76px;padding:23px 20px 23px 26px;border-radius:50%;background:#1b1622d9;box-shadow:0 0 0 3px #ffffffd9;box-sizing:border-box;transition:opacity .2s}
+.film .frame.on svg{opacity:0}
+.film .words{grid-area:words;align-self:end}
+.home .film h2{font-size:clamp(1.9rem,3.6vw,2.8rem);margin:0;line-height:1.2}
+.film p{margin:14px 0 0;font-size:1.25rem;font-weight:600;line-height:1.6;opacity:.85}
+.film .btn{grid-area:sound;place-self:start;margin-top:26px;background:#fffcf8;color:#5f4354;box-shadow:inset 0 0 0 2px #f0dad3}
+.film .btn.on .off,.film .btn:not(.on) .is-on,.film .btn.on .cross,.film .btn:not(.on) .wave{display:none}
 /* screenshots */
 .home .look h2{font-size:1.75rem;margin:46px 0 18px;letter-spacing:-.03em}
 .shots{display:grid;grid-template-columns:repeat(5,1fr);gap:20px}
@@ -42,6 +54,11 @@ button.btn{font-family:inherit;border:0;cursor:pointer}
  .facts li{font-size:.82rem;padding:4px 11px}
  .home .top .btns{margin-top:20px}
  .play{width:236px;margin-top:26px}
+ .film{grid-template:"words" "video" "sound"/1fr;justify-items:center;text-align:center;margin-top:34px;padding:0}
+ .film .frame{width:min(270px,78vw);margin-top:18px}
+ .home .film h2{font-size:1.6rem}
+ .film p{font-size:1.02rem;margin-top:8px}
+ .film .btn{place-self:center;margin-top:16px}
  .home .look h2{font-size:1.4rem;margin:34px 0 14px}
  .shots{display:flex;gap:14px;overflow-x:auto;margin-inline:-16px;padding:0 16px 14px;scroll-snap-type:x proximity;scroll-padding:16px}
  .shots figure{flex:0 0 172px;scroll-snap-align:start}
