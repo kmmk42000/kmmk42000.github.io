@@ -22,6 +22,7 @@
         gtag('event', 'demo_' + what, { ...more, game });
         if (what === 'start') show();
       });
+      next.contentWindow.addEventListener('keydown', escape); // keys go to the demo while it is played
       next.classList.add('ready');
       if (waiting) { waiting = false; next.contentWindow.demoOpen(); }
     });
@@ -59,13 +60,15 @@
 
   close.addEventListener('click', e => { byKey = !e.detail; leave(); }); // a key press on the button counts no clicks
   addEventListener('popstate', () => { pushed = false; hide(); });
-  addEventListener('keydown', e => { if (e.key === 'Escape' && open) { byKey = true; leave(); } });
-  document.getElementById('play').addEventListener('click', () => {
+  function escape(e) { if (e.key === 'Escape' && open) { byKey = true; leave(); } }
+  addEventListener('keydown', escape);
+  function play() {
     if (open) return;
     if (!small.matches) box.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
     if (frame?.classList.contains('ready')) frame.contentWindow.demoOpen();
     else { if (!frame) load(); waiting = true; show(); } // still on its way: starts as soon as it is here
-  });
+  }
+  document.getElementById('play').addEventListener('click', play);
   new MutationObserver(() => { if (frame && !open && lang() !== shown) load(); })
     .observe(root, { attributes: true, attributeFilter: ['class'] });
 
@@ -77,4 +80,11 @@
   }, { rootMargin: '300px' });
   if (document.readyState === 'complete') near.observe(box);
   else addEventListener('load', () => near.observe(box));
+
+  // The homepage button already said play: its link ends in #start, so nobody has to press twice.
+  // The mark is taken off again, so that a reload or a shared address shows the page as usual.
+  if (location.hash === '#start') {
+    history.replaceState(null, '', location.pathname + location.search);
+    play();
+  }
 })();
