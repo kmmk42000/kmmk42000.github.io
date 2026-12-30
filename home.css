@@ -42,9 +42,12 @@
 .march{position:absolute;bottom:9px;left:5%;width:39%;pointer-events:none}
 .ai{color:#5f4354;background:radial-gradient(ellipse at 100% 0,#ffe9c9,transparent 55%),linear-gradient(115deg,#ffd3dc,#ffe7dc 52%,#c9ede2)}
 .home .btn.pk{background:#f79bae;color:#5f2a3e;box-shadow:0 5px 0 #de7a92;border-radius:18px;font-weight:800}
+.home .btn.yl{background:#ffcb3d;color:#2a1c3d;box-shadow:0 5px 0 #d99a12;font-weight:800}
+.home .bh .btns{gap:12px}
+.home .bh .btn{padding-inline:16px;font-size:1.08rem;border-radius:16px}
 .home .ai .stores .btn{background:#fffcf8;color:#2a2228;border-radius:18px}
 .home .ai .stores .soon{color:#856474;box-shadow:inset 0 0 0 2px #f0dad3}
-.home .ai .desc{text-wrap:balance}
+.home .ai .desc,.home .bh .desc{text-wrap:balance}
 .btn.soon:hover{transform:none}
 .stores{display:contents}
 .home .ai .info{padding-bottom:108px}
@@ -85,6 +88,10 @@
  .home .ink .badge{font-size:.69rem;padding:3px 4px}
  .home .shot{height:300px;padding-top:22px}
  .home .phone{width:215px}
+ .home .bh .btns{gap:10px}
+ .home .bh .icon{justify-self:end}
+ .home .bh .btn{font-size:clamp(.8rem,3.7vw,1rem);padding-inline:12px}
+ .home .bh .btn.yl{flex:0 0 min(100%,290px);justify-content:center}
  .home .ai .info{padding-bottom:0}
  .march,.crew{display:none}
 }

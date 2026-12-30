@@ -4,6 +4,7 @@
 (() => {
   const root = document.documentElement;
   const box = document.getElementById('demo');
+  const game = box.dataset.game; // also the name of its folder
   const close = document.getElementById('close');
   const small = matchMedia('(max-width:760px),(max-height:500px)');
   const lang = () => root.classList.contains('en') ? 'en' : 'zh';
@@ -12,13 +13,13 @@
   function load() {
     const next = document.createElement('iframe');
     shown = lang();
-    next.title = shown === 'en' ? '2048 Animal Island demo' : '2048 動物島試玩';
+    next.title = box.querySelector(`.${shown} img`).alt;
     next.allow = 'autoplay';
-    next.src = '/animalisland/demo.html?lang=' + shown;
+    next.src = `/${game}/demo.html?lang=` + shown;
     next.addEventListener('load', () => {
       next.contentWindow.addEventListener('demo', e => {
         const { what, ...more } = e.detail;
-        gtag('event', 'demo_' + what, { ...more, game: 'animalisland' });
+        gtag('event', 'demo_' + what, { ...more, game });
         if (what === 'start') show();
       });
       next.classList.add('ready');

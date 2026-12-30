@@ -1,0 +1,18 @@
+/* on top of /game.css, in the colors of Block Hitter */
+.top.bh,.last.bh{color:#fff;text-shadow:0 1px 5px #50128555}
+.top.bh .btn,.last.bh .btn,.top.bh .tag,.top.bh .facts{text-shadow:none}
+.top.bh .tag{color:#6d2fc4;border-color:#dcc3ff}
+.top.bh .facts li{color:#4a2590;background:#fffffff0}
+.top.bh .lead,.last.bh .status{color:#fff}
+.last.bh .btn{color:#161419}
+.frame{border-color:#ddd3f2;box-shadow:0 10px 24px #3b1f7026}
+.play{box-shadow:0 24px 50px #2b0f6a59}
+.demo{background:#c0e3ee}
+.items{display:grid;grid-template-columns:repeat(7,1fr);gap:14px;margin:0;padding:0;list-style:none;text-align:center;font-weight:750}
+.items img{display:block;margin:0 auto 8px}
+.more{text-align:center;font-size:.9rem;margin:26px 0 0}
+.more a{color:inherit}
+@media(max-width:760px){
+ .items{grid-template-columns:repeat(4,1fr);gap:18px 6px;font-size:.86rem}
+ .items img{width:54px;height:54px}
+}
