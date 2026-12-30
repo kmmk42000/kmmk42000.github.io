@@ -83,7 +83,7 @@ if(!l)l=/^zh/i.test(navigator.language||'')?'zh':'en';if(l==='en'){document.docu
 <style>html.en .zh,html:not(.en) .en{display:none}</style>
 <link rel="stylesheet" href="/style.css?v=5">
 <link rel="stylesheet" href="/home.css?v=5">
-<link rel="stylesheet" href="/game.css?v=2">
+<link rel="stylesheet" href="/game.css?v=3">
 </head>
 <body class="home gamepage">
 <header class="nav"><div class="wrap">
@@ -112,7 +112,7 @@ if(!l)l=/^zh/i.test(navigator.language||'')?'zh':'en';if(l==='en'){document.docu
   </section>
 
   <section class="film" aria-labelledby="film-title">
-    <div class="frame" id="film">
+    <div class="frame" id="film" data-game="animalisland">
       <video width="720" height="1280" preload="none" muted playsinline aria-labelledby="film-title"></video>
       <button type="button" aria-label="播放或暫停影片 / Play or pause the video"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M6 3.5v17a1.2 1.2 0 0 0 1.8 1L22 13a1.2 1.2 0 0 0 0-2L7.8 2.5A1.2 1.2 0 0 0 6 3.5Z"/></svg></button>
     </div>
@@ -161,6 +161,6 @@ if(!l)l=/^zh/i.test(navigator.language||'')?'zh':'en';if(l==='en'){document.docu
 </div></footer>
 <script src="/animalisland/stores.js"></script>
 <script src="/play.js?v=2"></script>
-<script src="/animalisland/film.js"></script>
+<script src="/film.js"></script>
 </body>
 </html>

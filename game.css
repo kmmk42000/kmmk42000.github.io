@@ -56,7 +56,7 @@ button.btn{font-family:inherit;border:0;cursor:pointer}
  .play{width:236px;margin-top:26px}
  .film{grid-template:"words" "video" "sound"/1fr;justify-items:center;text-align:center;margin-top:34px;padding:0}
  .film .frame{width:min(270px,78vw);margin-top:18px}
- .home .film h2{font-size:1.6rem}
+ .home .film h2{font-size:1.6rem;justify-content:center}
  .film p{font-size:1.02rem;margin-top:8px}
  .film .btn{place-self:center;margin-top:16px}
  .home .look h2{font-size:1.4rem;margin:34px 0 14px}

@@ -3,6 +3,7 @@
   const root = document.documentElement;
   const box = document.getElementById('film');
   const video = box.querySelector('video');
+  const files = `/${box.dataset.game}/video/intro-`;
   const sound = document.getElementById('film-sound');
   const lang = () => root.classList.contains('en') ? 'en' : 'zh';
   let shown, seen = false;
@@ -12,8 +13,8 @@
   function pick() {
     if (shown === lang()) return;
     shown = lang();
-    video.poster = `/animalisland/video/intro-${shown}.webp`;
-    video.src = `/animalisland/video/intro-${shown}.mp4`; // nothing is fetched before it plays: preload="none"
+    video.poster = files + shown + '.webp';
+    video.src = files + shown + '.mp4'; // nothing is fetched before it plays: preload="none"
   }
   function sync() {
     const demo = root.classList.contains('playing');

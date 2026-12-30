@@ -1,0 +1,22 @@
+/* on top of /game.css, ink on squared paper; .stamp, .release, .parade and .guide are in /style.css */
+.top.paper,.last.paper{color:#191718;background:linear-gradient(#87644f16 1px,transparent 1px) 0 0/26px 26px,linear-gradient(90deg,#87644f16 1px,transparent 1px) 0 0/26px 26px,#fff5e9;border:1px solid #87644f20}
+.paper .stamp{font-weight:850}
+.paper .facts li{color:#3a322c;background:#fffdf9;box-shadow:inset 0 0 0 1.5px #dccbb8}
+.home .paper .btns{gap:10px}
+.home .paper .btn{padding-inline:18px;font-size:1.08rem;border-radius:40px;background:#fffcf8;color:#191718;border:2px solid #191718}
+.home .paper .btn.go{background:#191718;color:#fff}
+.paper .release{font-size:.88rem;font-weight:550;max-width:none;margin-top:16px}
+.paper .release a{color:inherit;font-weight:750}
+.last.paper .status{color:#645950}
+.frame{border-color:#ddd3c6;box-shadow:0 10px 24px #2b211a24}
+.play{background:#171516;border-color:#504d4a;box-shadow:0 24px 50px #2b211a45}
+.demo,.film video{background:#faf9f7}
+.film .btn{color:#191718}
+.shots figcaption{text-wrap:balance}
+.gamepage .guide{margin:38px 0 46px;scroll-margin-top:96px}
+@media(max-width:760px){
+ .home .paper .btn{font-size:clamp(.8rem,3.7vw,1rem);padding-inline:14px}
+ .home .top.paper .btn.go{flex:0 0 min(100%,290px);justify-content:center}
+ .paper .release{font-size:.8rem;margin-top:14px}
+ .paper .parade{display:none}
+}
