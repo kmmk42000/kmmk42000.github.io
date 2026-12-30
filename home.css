@@ -30,6 +30,15 @@
 .home .bh .info{text-shadow:0 1px 5px #50128555}
 .home .bh .btns{text-shadow:none}
 .home .small-links{opacity:1;font-size:.85rem;margin-top:14px}
+/* the whole card opens the page about the game; its buttons and small links lie on top,
+   and .look says so on the picture */
+.home h2 a{color:inherit;text-decoration:none}
+.home h2 a:after{content:"";position:absolute;inset:0;border-radius:inherit}
+.home .btns>*,.home .small-links a{position:relative;z-index:1}
+.home .badge{pointer-events:none}
+.look{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:.5em;white-space:nowrap;padding:13px 24px;border-radius:99px;background:#1b1622;color:#fff;font-size:1.12rem;font-weight:800;line-height:1.3;box-shadow:0 0 0 3px #ffffffd9,0 10px 24px #1b162255;transition:transform .2s}
+.look svg{width:.5em;height:.82em}
+.home .game:hover .look{transform:translateX(-50%) scale(1.06)}
 .home .shot{height:clamp(370px,39vw,458px);align-items:flex-start;padding-top:28px}
 .home .phone{width:66%;transform:rotate(10deg);border:2px solid #666;padding:7px;border-radius:14% / 7%;transition:transform .5s}
 .home .phone img{border-radius:11% / 5.5%}
@@ -88,6 +97,7 @@
  .home .ink .badge{font-size:.69rem;padding:3px 4px}
  .home .shot{height:300px;padding-top:22px}
  .home .phone{width:215px}
+ .look{bottom:18px;font-size:1.05rem;padding:12px 22px}
  .home .bh .btns{gap:10px}
  .home .bh .icon{justify-self:end}
  .home .bh .btn{font-size:clamp(.8rem,3.7vw,1rem);padding-inline:12px}
@@ -98,4 +108,5 @@
 @media(prefers-reduced-motion:reduce){
  .home *,.home *::before,.home *::after{animation:none!important;transition:none!important}
  .home .game:hover .phone,.home .btn:hover{transform:none}
+ .home .game:hover .look{transform:translateX(-50%)}
 }
