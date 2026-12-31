@@ -10,6 +10,7 @@
 
 ## 其他 Other
 
+- [2048 動物島 隱私政策 Privacy](https://kmmk42000.github.io/privacy/animalisland/)
 - [Block Hitter 隱私政策 Privacy](https://kmmk42000.github.io/privacy/blockhitter/)
 - [Block Hitter 支援 Support](https://kmmk42000.github.io/privacy/blockhitter/support.html)
 - [墨線防衛隊 隱私政策 Privacy](https://kmmk42000.github.io/privacy/inkano/)
