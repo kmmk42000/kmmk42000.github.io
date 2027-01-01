@@ -110,3 +110,18 @@
  .home .game:hover .phone,.home .btn:hover{transform:none}
  .home .game:hover .peek{transform:translateX(-50%)}
 }
+/* for /home.css: the card of Grabby Kings */
+.home .game.gk{color:#14252b;background:repeating-conic-gradient(from 0deg at 50% 78%,#bfe7ef 0 7deg,#a9dde8 7deg 14deg)}
+.game.gk .hills{position:absolute;left:0;bottom:0;width:100%;height:150px}
+.home .game.gk .info{padding-bottom:20px}
+.home .game.gk .btn{white-space:nowrap;border:3px solid #14252b;border-radius:16px;box-shadow:0 5px 0 #14252b;padding:11px 20px;font-size:1.1rem;font-weight:800;background:#fffdf6;color:#14252b}
+.home .game.gk .btn.go{background:#2f6fe4;color:#fff}
+.home .game.gk .btn.soon{box-shadow:none;border-style:dashed;color:#3f555c}
+.home .game.gk .phone{background:#14252b;border-color:#14252b}
+.game.gk .retinue{grid-column:1/-1;display:flex;align-items:end;gap:8px;margin-top:26px}.game.gk .retinue img{width:62px}
+@media(max-width:760px){
+ .home .game.gk .icon{justify-self:end}.game.gk .retinue{display:none}
+ .home .game.gk .btn{font-size:.94rem;padding:9px 11px;border-width:2.5px;gap:6px}
+ .home .game.gk .btns{gap:8px;flex-wrap:nowrap;justify-content:center}
+}
+@media(max-width:360px){.home .game.gk .btns{flex-wrap:wrap}.home .game.gk .desc{font-size:.86rem}}
