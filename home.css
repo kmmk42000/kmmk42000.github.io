@@ -122,6 +122,6 @@
 @media(max-width:760px){
  .home .game.gk .icon{justify-self:end}.game.gk .retinue{display:none}
  .home .game.gk .btn{font-size:.94rem;padding:9px 11px;border-width:2.5px;gap:6px}
- .home .game.gk .btns{gap:8px;flex-wrap:nowrap;justify-content:center}
+ .home .game.gk .btns{display:grid;grid-template-columns:auto auto;gap:10px 8px;justify-content:center}.home .game.gk .btn.go{grid-column:1/-1;justify-content:center}
 }
-@media(max-width:360px){.home .game.gk .btns{flex-wrap:wrap}.home .game.gk .desc{font-size:.86rem}}
+@media(max-width:374px){.home .game.gk .btn{font-size:.8rem;padding:9px 8px;gap:5px}.home .game.gk .desc{font-size:.86rem}}

@@ -30,9 +30,9 @@
  .top.gk .lead{font-size:1rem}
  .top.gk .play{margin-top:20px;margin-bottom:22px}
  .home .top.gk .btn,.home .last.gk2 .btn{font-size:.94rem;padding:9px 11px;border-width:2.5px;gap:6px}
- .home .top.gk .btns,.home .last.gk2 .btns{gap:8px;flex-wrap:nowrap;justify-content:center}
+ .home .top.gk .btns,.home .last.gk2 .btns{display:grid;grid-template-columns:auto auto;gap:10px 8px;justify-content:center}.home .top.gk .btn.go,.home .last.gk2 .btn.go{grid-column:1/-1;justify-content:center}
  .pitch .court{display:none}.court.low{display:flex;justify-content:center;position:relative;gap:4px;margin:-8px 0 14px}.court.low img{width:58px}.court.low .k0{width:72px}
  .jobs{grid-template-columns:repeat(3,1fr);gap:14px 12px;font-size:.92rem}
  .boss{flex-wrap:wrap;text-align:center;margin-top:34px;padding:24px 18px}.boss .s{display:none}.boss .d{width:130px}
 }
-@media(max-width:360px){.home .top.gk .btns,.home .last.gk2 .btns{flex-wrap:wrap}.top.gk .lead{font-size:.9rem}}
+@media(max-width:374px){.home .top.gk .btn,.home .last.gk2 .btn{font-size:.8rem;padding:9px 8px;gap:5px}.top.gk .lead{font-size:.9rem}}
