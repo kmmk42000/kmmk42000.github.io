@@ -7,7 +7,7 @@
 - [2048 動物島 2048 Animal Island](https://kmmk42000.github.io/animalisland/): 六角形島上的 2048 益智遊戲，一樣的動物滑在一起就合體變大，300 關加無盡模式。可在網頁試玩一關，Android 版已在 Google Play 上架，iPhone 版即將推出。A hex-grid 2048 puzzle game with a playable web demo; out now on Google Play (https://play.google.com/store/apps/details?id=com.lazylab.AnimalIsland2048), iPhone coming soon.
 - [Block Hitter](https://kmmk42000.github.io/blockhitter/): 可愛療癒的打磚塊遊戲，彈跳、連擊、收集星星，200 關、4 個世界。可在網頁試玩一關，[App Store](https://apps.apple.com/app/id6791591580) 與 [Google Play](https://play.google.com/store/apps/details?id=com.lazylab.BlockHitter) 免費下載。A cute brick-breaker with 200 levels and a playable web demo; free on iOS and Android.
 - [墨線防衛隊 INKANO](https://kmmk42000.github.io/inkano/): 用墨線改變蟲子的路線，擺好砲塔守住陣地。經典、戰術、無盡三種玩法，目前 Android 與 iPhone（TestFlight）免費試玩。A line-drawing tower defense game, in free playtest.
-- [國王搶地盤 Grabby Kings](https://kmmk42000.github.io/grabbykings/): 佔地盤策略遊戲，國王守家、士兵去搶，砍樹、蓋橋、攻下城堡。32 關加 8 張大陸戰、四個國家。可在網頁試玩一關，iPhone 版準備中。A land-grabbing strategy game with 32 stages, 8 big lands and a playable web demo; iPhone version on its way.
+- [國王搶地盤 Grabby Kings](https://kmmk42000.github.io/grabbykings/): 佔地盤策略遊戲，國王守家、士兵去搶，砍樹、蓋橋、攻下城堡。32 關加 8 張大陸戰、四個國家。可在網頁試玩一關，iPhone 版（TestFlight）試玩中。A land-grabbing strategy game with 32 stages, 8 big lands and a playable web demo; iPhone version in playtest on TestFlight.
 
 ## 其他 Other
 
