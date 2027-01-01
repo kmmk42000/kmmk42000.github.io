@@ -68,7 +68,7 @@
 @media(prefers-color-scheme:dark){
  .home{--bg:#18161e;--fg:#faf6f0}
  .playground #trace,.playground #trail{stroke:#f8efe3}
- .playground #walker{filter:drop-shadow(0 0 2px white)}
+ .playground #walker,.playground #king{filter:drop-shadow(0 0 2px white)}
 }
 @media(max-width:900px){
  .home .info{column-gap:14px;padding-left:7%}
